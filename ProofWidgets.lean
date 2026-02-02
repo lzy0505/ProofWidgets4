@@ -9,6 +9,7 @@ public import ProofWidgets.Component.InteractiveSvg
 public import ProofWidgets.Component.MakeEditLink
 public import ProofWidgets.Component.OfRpcMethod
 public import ProofWidgets.Component.Panel.Basic
+public import ProofWidgets.Component.Panel.EnhancedGoalPanel
 public import ProofWidgets.Component.Panel.GoalTypePanel
 public import ProofWidgets.Component.Panel.SelectionPanel
 public import ProofWidgets.Component.PenroseDiagram
